@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Porcelain Dental Studio | Dental Clinic in BGC, Taguig</title>
+<meta name="description" content="Dental clinic in BGC, Taguig for check-ups, clear aligners, porcelain veneers, implants and whitening. Prices from PHP 1,500. Open until 8 PM on weekdays. Book on Messenger.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-checkup.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Porcelain Dental Studio",
+  "url": "https://porcelaindentalstudio.com/",
+  "image": "img/hero-checkup.webp",
+  "telephone": "+63-2-8000-0000",
+  "email": "hello@porcelaindentalstudio.com",
+  "priceRange": "PHP 1,500 to PHP 150,000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7th floor, 9th Avenue corner 28th Street",
+    "addressLocality": "Bonifacio Global City, Taguig",
+    "addressRegion": "Metro Manila",
+    "postalCode": "1634",
+    "addressCountry": "PH"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 14.5531, "longitude": 121.0476 },
+  "openingHours": ["Mo-Fr 11:00-20:00", "Sa 09:00-17:00"],
+  "medicalSpecialty": ["Dentistry", "Prosthodontic", "Orthodontic"],
+  "paymentAccepted": "Cash, credit card, GCash, Maya, HMO"
+}
+</script>
+<style>
+:root{
+  --ink:#13233F;
+  --muted:#4A5870;
+  --porcelain:#E4EDF6;
+  --porcelain-2:#C9DAEC;
+  --line:#D5E1EE;
+  --white:#FFFFFF;
+  --serif:"Gloock", Georgia, serif;
+  --sans:"Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:1240px;
+  --gut:clamp(16px, 4vw, 56px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--white);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:2px}
+.btn:focus-visible{outline-color:var(--ink);box-shadow:0 0 0 6px var(--porcelain-2)}
+
+/* concept strip */
+.strip{background:var(--porcelain);color:var(--ink);font-size:13px;text-align:center;padding:6px 16px}
+.strip a{font-weight:500}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px}
+.logo{text-decoration:none;display:flex;align-items:baseline;gap:10px;white-space:nowrap}
+.logo b{font:400 26px/1 var(--serif)}
+.logo span{font-size:13px;color:var(--muted);letter-spacing:.04em}
+nav ul{display:flex;gap:32px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-size:15px;font-weight:500;padding:6px 0;border-bottom:1px solid transparent}
+nav a:hover{border-bottom-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--white);text-decoration:none;font:500 16px/1 var(--sans);padding:17px 26px;border-radius:999px;transition:background .2s}
+.btn:hover{background:#21365C}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.small{padding:12px 20px;font-size:15px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100vh - 100px);max-height:860px}
+.hero-text{display:flex;flex-direction:column;justify-content:center;padding:64px var(--gut) 64px max(var(--gut), calc((100vw - var(--wrap))/2 + var(--gut)))}
+.hero h1{font-size:clamp(40px,4.4vw,68px);line-height:1.04;max-width:12ch}
+.hero p{font-size:19px;color:var(--muted);margin:28px 0 40px;max-width:36ch}
+.hero .actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.call-link{font-weight:500;text-underline-offset:4px}
+.hero-img{position:relative;overflow:hidden;background:var(--porcelain)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:78% 30%}
+.hours-tag{position:absolute;left:28px;bottom:28px;background:var(--white);padding:16px 22px;font-size:15px;box-shadow:0 1px 2px rgba(19,35,63,.08)}
+.hours-tag strong{display:block;font-weight:600;color:var(--ink)}
+.hours-tag{color:var(--muted)}
+
+/* sections */
+section{padding:clamp(80px,10vw,140px) 0}
+h2{font-size:clamp(36px,4vw,56px);line-height:1.08}
+
+/* treatments */
+.treat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.treat figure{margin:0;position:sticky;top:110px}
+.treat figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% 50%}
+.list{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--line)}
+.list li{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:26px 0;border-bottom:1px solid var(--line)}
+.list h3{font-size:26px;line-height:1.2}
+.list p{color:var(--muted)}
+
+/* prices */
+.prices{background:var(--porcelain)}
+.prices-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(40px,6vw,96px);align-items:center}
+.price-list{list-style:none;margin:40px 0 24px;padding:0}
+.price-list li{display:flex;align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px solid var(--porcelain-2);font-size:18px}
+.price-list li::after{content:"";order:2;flex:1;border-bottom:1px dotted #8FA6C2;transform:translateY(-5px)}
+.price-list span{order:1}
+.price-list b{order:3;font-weight:600;white-space:nowrap}
+.price-list small{font-size:14px;color:var(--muted);font-weight:400}
+.note{color:var(--muted);font-size:15px;max-width:52ch}
+.prices figure{margin:0}
+.prices figure img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:60% 85%}
+
+/* dentist */
+.doc{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(40px,6vw,96px);align-items:center}
+.doc img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.doc p{margin-top:20px;color:var(--muted);font-size:18px;max-width:40ch}
+.doc .role{margin-top:8px;font-size:15px;font-weight:500;color:var(--ink)}
+
+/* book */
+.book{background:var(--ink);color:var(--white)}
+.book-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:end}
+.book p{color:var(--porcelain-2);font-size:19px;margin-top:20px;max-width:34ch}
+.channels{display:flex;flex-direction:column;gap:12px}
+.channels a{display:flex;align-items:center;justify-content:space-between;gap:16px;text-decoration:none;padding:20px 24px;border:1px solid #3A4C6C;border-radius:14px;font-weight:500;font-size:18px;transition:background .2s,border-color .2s}
+.channels a:hover{background:#1D3054;border-color:var(--porcelain-2)}
+.channels a.main{background:var(--white);color:var(--ink);border-color:var(--white)}
+.channels a.main:hover{background:var(--porcelain)}
+.channels small{font-weight:400;font-size:15px;opacity:.85}
+.channels svg{width:22px;height:22px;flex:none}
+.channels .lab{display:flex;align-items:center;gap:14px}
+.book .hmo{margin-top:clamp(48px,6vw,72px);padding-top:28px;border-top:1px solid #3A4C6C;color:var(--porcelain-2);font-size:16px;max-width:none}
+.book .hmo b{color:var(--white);font-weight:500}
+
+/* find */
+.find-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:clamp(32px,4vw,56px);align-items:stretch}
+.find-info address{font-style:normal;font-size:19px;margin-top:28px}
+.park{margin-top:12px;color:var(--muted);font-size:16px}
+.hours{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}
+.hours td{padding:10px 0;border-bottom:1px solid var(--line)}
+.hours td+td{text-align:right;font-variant-numeric:tabular-nums}
+.find-info .call-link{display:inline-block;margin-top:24px}
+.map{display:flex;flex-direction:column;background:var(--porcelain);min-height:360px}
+.map svg{flex:1;width:100%;height:100%;min-height:300px}
+.map a{display:block;padding:14px 18px;font-size:15px;font-weight:500;border-top:1px solid var(--porcelain-2);text-underline-offset:4px}
+.room img{width:100%;height:100%;object-fit:cover;min-height:360px}
+
+footer{border-top:1px solid var(--line);padding:36px 0 40px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
+footer b{font:400 20px/1 var(--serif);color:var(--ink)}
+
+.dock{display:none}
+
+@media (max-width:1000px){
+  .find-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .room{display:none}
+}
+@media (max-width:820px){
+  body{font-size:16px;padding-bottom:76px}
+  nav,.bar .btn{display:none}
+  .bar{height:60px}
+  .logo b{font-size:23px}
+  .hero{grid-template-columns:1fr;min-height:0;max-height:none}
+  .hero-text{padding:40px var(--gut) 36px}
+  .hero p{font-size:17px;margin:18px 0 28px}
+  .hero-img{aspect-ratio:4/3}
+  .hours-tag{left:16px;bottom:16px;padding:12px 16px;font-size:14px}
+  .treat,.prices-grid,.doc,.book-grid,.find-grid{grid-template-columns:1fr}
+  .treat figure{position:static}
+  .treat figure img{aspect-ratio:3/2}
+  .list{margin-top:28px}
+  .list li{padding:20px 0}
+  .list h3{font-size:23px}
+  .prices figure{order:-1}
+  .prices figure img{aspect-ratio:3/2}
+  .price-list{margin-top:28px}
+  .price-list li{font-size:16px}
+  .doc p{font-size:17px}
+  .channels a{padding:18px 20px;font-size:17px}
+  .map{min-height:300px}
+  .dock{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--white);border-top:1px solid var(--line)}
+  .dock a{flex:1;justify-content:center;padding:15px 12px;font-size:15px}
+  .dock a.alt{flex:0 0 auto;background:var(--white);color:var(--ink);border:1px solid var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="strip"><a href="https://atienzaveejay.github.io/ui-design/">Concept design by Veejay Atienza</a>. Not a real business.</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Porcelain Dental Studio, home"><b>Porcelain</b><span>DENTAL STUDIO BGC</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#treatments">Treatments</a></li>
+        <li><a href="#prices">Prices</a></li>
+        <li><a href="#dentist">Dentist</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <a class="btn small" href="#visit">Book on Messenger</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0" aria-labelledby="h1">
+    <div class="hero-text">
+      <h1 id="h1">Dental clinic in BGC, open until 8 PM on weekdays</h1>
+      <p>Check-ups, clear aligners, veneers and implants on 9th Avenue. Send us a message and we'll find you a slot after work.</p>
+      <div class="actions">
+        <a class="btn" href="#visit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C7 3 3 6.7 3 11.3c0 2.6 1.3 4.9 3.3 6.4V21l3-1.7c.9.3 1.8.4 2.7.4 5 0 9-3.7 9-8.4S17 3 12 3z"/><path d="M7.5 13.5l3-3 2.5 2 3.5-3"/></svg>
+          Book on Messenger
+        </a>
+        <a class="call-link" href="tel:+63280000000">or call (02) 8000 0000</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="img/hero-checkup.webp" width="1920" height="1088" alt="A patient relaxing in the dental chair during a check-up in a bright treatment room" fetchpriority="high">
+      <p class="hours-tag"><strong>Mon to Fri, 11 AM to 8 PM</strong>Saturdays 9 AM to 5 PM</p>
+    </div>
+  </section>
+
+  <section id="treatments" aria-labelledby="t-h">
+    <div class="wrap treat">
+      <figure><img src="img/clear-aligner.webp" width="1400" height="1114" loading="lazy" alt="A patient holding a clear aligner up to her smile"></figure>
+      <div>
+        <h2 id="t-h">Treatments</h2>
+        <ul class="list">
+          <li><h3>Check-ups and cleaning</h3><p>Every six months, with digital X-rays only when you need them.</p></li>
+          <li><h3>Clear aligners</h3><p>Straighter teeth without metal braces. We scan your teeth and show you the full plan and price before you start.</p></li>
+          <li><h3>Porcelain veneers</h3><p>Thin ceramic shells for chipped or stained front teeth. You choose the shade with us in the chair.</p></li>
+          <li><h3>Dental implants</h3><p>A fixed replacement for a missing tooth. Two short visits, with a few months of healing in between. We place them here, with no referral to another clinic.</p></li>
+          <li><h3>Teeth whitening</h3><p>One hour in the clinic, or trays you wear at home for two weeks.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices" class="prices" aria-labelledby="p-h">
+    <div class="wrap prices-grid">
+      <div>
+        <h2 id="p-h">Prices</h2>
+        <ul class="price-list">
+          <li><span>Consultation</span><b>₱1,500</b></li>
+          <li><span>Cleaning</span><b>₱2,500</b></li>
+          <li><span>In-clinic whitening</span><b>₱18,000</b></li>
+          <li><span>Porcelain veneer <small>per tooth</small></span><b>from ₱28,000</b></li>
+          <li><span>Clear aligners <small>full treatment</small></span><b>from ₱150,000</b></li>
+          <li><span>Implant with crown <small>per tooth</small></span><b>from ₱120,000</b></li>
+        </ul>
+        <p class="note">Your exact price comes after the consultation, in writing. If you go ahead with treatment, the ₱1,500 is deducted. Installments are available on aligners and implants through partner credit cards.</p>
+      </div>
+      <figure><img src="img/veneer-shades.webp" width="1400" height="933" loading="lazy" alt="A dentist holding a porcelain shade guide used to match veneers to natural teeth"></figure>
+    </div>
+  </section>
+
+  <section id="dentist" aria-labelledby="d-h">
+    <div class="wrap doc">
+      <img src="img/dentist-xray.webp" width="1400" height="933" loading="lazy" alt="The dentist showing a patient her X-ray on a tablet">
+      <div>
+        <h2 id="d-h">Your dentist</h2>
+        <p class="role">Dr. Lia Montecastro, DMD</p>
+        <p>Dr. Lia sees every new patient herself. She focuses on prosthodontics, the specialty behind veneers and implants, and she'll go through your X-ray with you before any work begins.</p>
+        <p>Your first visit takes about 45 minutes. You leave with a written plan and the price of each step, and nothing is done that day unless you ask for it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" aria-labelledby="b-h">
+    <div class="wrap">
+      <div class="book-grid">
+        <div>
+          <h2 id="b-h">Book a visit</h2>
+          <p>Send your name and a day that works for you. Tell us if it's your first visit or if something hurts, and we'll fit you in sooner. We reply within the hour during clinic hours.</p>
+        </div>
+        <div class="channels">
+          <a class="main" href="#visit"><span class="lab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C7 3 3 6.7 3 11.3c0 2.6 1.3 4.9 3.3 6.4V21l3-1.7c.9.3 1.8.4 2.7.4 5 0 9-3.7 9-8.4S17 3 12 3z"/><path d="M7.5 13.5l3-3 2.5 2 3.5-3"/></svg>Messenger</span><small>Fastest reply</small></a>
+          <a href="viber://chat?number=%2B639170000000"><span class="lab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5C4 6.5 7 4 12 4s8 2.5 8 7.5-3 7.5-8 7.5c-.8 0-1.6-.1-2.3-.2L6.5 21v-3.2C5 16.6 4 14.6 4 11.5z"/><path d="M9.5 8.5c.4 2.6 2.3 4.6 5 5.2"/></svg>Viber</span><small>0917 000 0000</small></a>
+          <a href="tel:+63280000000"><span class="lab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>Call</span><small>(02) 8000 0000</small></a>
+        </div>
+      </div>
+      <p class="hmo"><b>HMO:</b> Maxicare, Intellicare, MediCard and Pacific Cross cover check-ups and cleaning here. <b>Expat insurance:</b> we give you an itemised receipt to claim.</p>
+    </div>
+  </section>
+
+  <section id="visit" aria-labelledby="v-h">
+    <div class="wrap find-grid">
+      <div class="find-info">
+        <h2 id="v-h">Find us</h2>
+        <address>7th floor, 9th Avenue corner 28th Street<br>Bonifacio Global City, Taguig 1634</address>
+        <p class="park">Pay parking in the building basement. Grab drop-off at the 9th Avenue lobby.</p>
+        <table class="hours">
+          <tr><td>Monday to Friday</td><td>11 AM to 8 PM</td></tr>
+          <tr><td>Saturday</td><td>9 AM to 5 PM</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <a class="call-link" href="mailto:hello@porcelaindentalstudio.com">hello@porcelaindentalstudio.com</a>
+      </div>
+      <div class="map">
+        <svg viewBox="0 0 400 320" role="img" aria-labelledby="map-t">
+          <title id="map-t">Map: the clinic is at the corner of 9th Avenue and 28th Street in BGC</title>
+          <rect width="400" height="320" fill="#E4EDF6"/>
+          <g fill="#FFFFFF">
+            <rect x="0" y="40" width="400" height="14"/><rect x="0" y="130" width="400" height="14"/><rect x="0" y="220" width="400" height="14"/>
+            <rect x="60" y="0" width="14" height="320"/><rect x="170" y="0" width="14" height="320"/><rect x="280" y="0" width="14" height="320"/>
+          </g>
+                    <g font-family="Schibsted Grotesk, sans-serif" font-size="13" font-weight="500" fill="#4A5870">
+            <text x="304" y="34">5th Ave</text><text x="304" y="124">7th Ave</text><text x="304" y="214">9th Ave</text>
+            <text x="78" y="300">26th St</text><text x="188" y="300">28th St</text>
+          </g>
+          <circle cx="177" cy="227" r="22" fill="#13233F" opacity=".12"/>
+          <path d="M177 208c-7 0-12 5-12 11.5 0 8 12 19.5 12 19.5s12-11.5 12-19.5C189 213 184 208 177 208z" fill="#13233F"/>
+          <circle cx="177" cy="219.5" r="4" fill="#FFFFFF"/>
+        </svg>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=14.5531,121.0476">Open in Google Maps</a>
+      </div>
+      <div class="room"><img src="img/treatment-room.webp" width="1200" height="1500" loading="lazy" alt="A treatment room with a navy dental chair and a screen for X-rays"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Porcelain Dental Studio</b>
+    <span>9th Avenue corner 28th Street, BGC, Taguig · (02) 8000 0000</span>
+    <span>Concept design. Not a real clinic.</span>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="btn" href="#visit">Book on Messenger</a>
+  <a class="btn alt" href="tel:+63280000000" aria-label="Call the clinic">Call</a>
+</div>
+
+</body>
+</html>

@@ -212,7 +212,8 @@ THEME_BOOT = ("<script>try{var t=localStorage.getItem('theme');if(t)document.doc
 
 MENU = [
     ("Growth", [("Growth marketing", "/growth/", "Strategy, reporting and the work itself"), ("SEO and content", "/growth/", "Articles and guides that rank"),
-                ("Meta and Google ads", "/growth/", "Tracking, audiences and creative"), ("Email and reporting", "/growth/", "Newsletters and weekly numbers")]),
+                ("Meta and Google ads", "/growth/", "Tracking, audiences and creative"), ("Email and reporting", "/growth/", "Newsletters and weekly numbers"),
+                ("Dental clinic websites", "/dental-clinic-websites/", "Website and Google Maps for clinics")]),
     ("Content", [("Video editing", "/video-editing/", "Shorts, YouTube, real estate, ads"), ("Graphics", "/graphics/", "Posts, carousels, pins, thumbnails"),
                  ("Social media management", "/social-media/", "Plan, post and reply")]),
     ("Design", [("Websites and UI", "/ui-design/", "Shopify stores to sales pages"), ("Pitch decks and media kits", "/decks/", "Slides, PowerPoint or PDF")]),
@@ -934,7 +935,7 @@ def build_hire(pages, work):
         if prices:
             links.append(("prices", "Prices"))
             extra.append(f'<section class="wrap section" id="prices"><h2>Prices</h2><ul class="price-list">{prices}</ul>'
-                         f'<p class="note">Starting prices. The final quote depends on length, volume and turnaround.</p></section>')
+                         f'<p class="note">{e(h.get("price_note", "Starting prices. The final quote depends on length, volume and turnaround."))}</p></section>')
         stype = SERVICE_TYPE.get(h["path"])
         if stype and not gallery:
             pool = [i for i in LIBRARY if stype in i["types"] or (stype == "video" and set(i["types"]) & {"short", "long", "podcast", "video-ads"})
@@ -946,8 +947,9 @@ def build_hire(pages, work):
                 extra.append(f'<section class="wrap section" id="industries"><h2>Browse by industry</h2>'
                              f'<p class="note">Open the work library filtered to this service and one industry.</p>'
                              f'<div class="next-service by-industry">{chips}<a href="{u("/work/")}#type={stype}">All {len(pool)} pieces</a></div></section>')
-        links.append(("how", "How it works"))
-        extra.append(process_block().replace('<section class="wrap section">', '<section class="wrap section" id="how">', 1))
+        if h.get("process", "true") != "false":
+            links.append(("how", "How it works"))
+            extra.append(process_block().replace('<section class="wrap section">', '<section class="wrap section" id="how">', 1))
         others = "".join(f'<a href="{u(href)}">{e(n)}</a>' for n, href in services if href != h["path"])
         links.append(("other", "Other services"))
         extra.append(f'<section class="wrap section" id="other"><h2>Other services</h2><div class="next-service">{others}</div></section>')
